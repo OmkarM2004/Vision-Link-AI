@@ -1,0 +1,13 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "python-dotenv>=1.2.1",
+    "vision-agents-plugins-gemini==0.2.0",
+    "vision-agents-plugins-getstream==0.2.0",
+    "vision-agents[gemini,getstream]==0.2.0",
+]
